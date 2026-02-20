@@ -1,4 +1,10 @@
-# cupp.py - Common User Passwords Profiler
+Wi-Fi 
+# CUPP - Common User Passwords Profiler
+
+[![Build Status](https://travis-ci.org/Mebus/cupp.svg?branch=master)](https://travis-ci.org/Mebus/cupp)
+[![Coverage Status](https://coveralls.io/repos/github/Mebus/cupp/badge.svg)](https://coveralls.io/github/Mebus/cupp)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/be081b6a20b043ce9d79fd3d48b40009)](https://app.codacy.com/gh/Mebus/cupp/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
+[![Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/img/badges/Rawsec-inventoried-FF5050_plastic.svg)](https://inventory.raw.pm/)
 
  
 ## About
@@ -15,10 +21,19 @@
   guessed by someone profiling the user, such as a birthday, nickname, address,
   name of a pet or relative, or a common word such as God, love, money or password.
 
-  That is why CUPP has born, and it can be used in situations like legal
+  That is why CUPP was born, and it can be used in situations like legal
   penetration tests or forensic crime investigations.
 
 
+Requirements
+------------
+
+You need Python 3 to run CUPP.
+
+Qu ick start
+-----------
+
+    $ python3 cupp.py -h
 
 ## Options
 
@@ -44,6 +59,9 @@
 
    CUPP has configuration file cupp.cfg with instructions.
 
+## Example (Fast forwarded)
+
+![cupp-example](screenshots/cupp-example.gif)
 
 ## License
 
@@ -68,7 +86,7 @@
 This project was imported into https://github.com/Mebus/cupp by Mebus from:  
 http://www.remote-exploit.org/content/cupp-3.0.tar.gz  
 http://www.remote-exploit.org/articles/misc_research__amp_code/index.html  
-to encourage further developement of the tool.
+to encourage further development of the tool.
 
 ## Original author
 
@@ -93,4 +111,8 @@ to encourage further developement of the tool.
 
   * Andrea Giacomo  
     https://github.com/codepr
+
+  * quantumcore  
+    https://github.com/quantumcore
+    
 
