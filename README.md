@@ -1,3 +1,4 @@
+Wi-Fi 
 # CUPP - Common User Passwords Profiler
 
 [![Build Status](https://travis-ci.org/Mebus/cupp.svg?branch=master)](https://travis-ci.org/Mebus/cupp)
@@ -29,7 +30,7 @@ Requirements
 
 You need Python 3 to run CUPP.
 
-Quick start
+Qu ick start
 -----------
 
     $ python3 cupp.py -h
